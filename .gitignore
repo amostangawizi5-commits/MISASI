@@ -1,0 +1,30 @@
+# Local configuration and secrets
+.env
+*.env
+!.env.example
+
+# Node dependencies and runtime output
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+backend/uploads/
+
+# Flutter/Dart generated files and build output
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/build/
+**/coverage/
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+
+# Local database/backups and temporary files
+*.dump
+*.sql.gz
+*.bak
+*.tmp
